@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" role="img" aria-label="2. database-agent: Describe an app in plain English. Get a SQLite schema, the SQL for it, and endpoints to go with it.">
+<title>2. database-agent: Describe an app in plain English. Get a SQLite schema, the SQL for it, and endpoints to go with it.</title>
+<rect x="0" y="0" width="900" height="118" rx="14" fill="#f3eee4"/>
+
+<text x="44" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-style="italic" fill="#b8431f">2</text>
+<text x="116" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#1f1b16">database-agent</text>
+<text x="116" y="78" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6b6258">Describe an app in plain English. Get a SQLite schema,</text>
+<text x="116" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6b6258">the SQL for it, and endpoints to go with it.</text>
+<text x="842" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" text-anchor="end" fill="#1f1b16">↗</text>
+
+</svg>
