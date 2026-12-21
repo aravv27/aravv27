@@ -18,5 +18,7 @@
 Also on here: [XAI-DeepFake-Detection](https://github.com/aravv27/XAI-DeepFake-Detection) · [anonymous-messenger](https://github.com/aravv27/anonymous-messenger) · [legal-research](https://github.com/aravv27/legal-research) · [Enhanced-File-Analysis](https://github.com/aravv27/Enhanced-File-Analysis) · [Cog-fall-detection](https://github.com/aravv27/Cog-fall-detection) · [cctv-frigate-intern](https://github.com/aravv27/cctv-frigate-intern) · [finance-helper-tool](https://github.com/aravv27/finance-helper-tool) · [AgileAI](https://github.com/aravv27/AgileAI)
 
 <p>
-<a href="https://www.linkedin.com/in/aravind-p-28aa4a28b/"><img src="./assets/contact.svg" width="100%" alt="Need something built? Agents, voice, data tools, ML prototypes. Message me on LinkedIn: linkedin.com/in/aravind-p-28aa4a28b"></a>
+<img src="./assets/contact.svg" width="100%" alt="Need something built? Agents, voice, data tools, ML prototypes. Reach me on LinkedIn or through Admrls.">
+<a href="https://www.linkedin.com/in/aravind-p-28aa4a28b/"><img src="./assets/contact-linkedin.svg" width="100%" alt="LinkedIn: linkedin.com/in/aravind-p-28aa4a28b"></a>
+<a href="https://www.admrls.com"><img src="./assets/contact-admrls.svg" width="100%" alt="Admrls: admrls.com"></a>
 </p>
