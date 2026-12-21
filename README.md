@@ -1,5 +1,5 @@
 <p>
-<img src="./assets/hero.svg" width="100%" alt="Aravind Prakash. I build AI agents and the tools around them. Open to freelance work.">
+<img src="./assets/hero.svg" width="100%" alt="Aravind Prakash. I build AI agents and the tools around them. Working with Admrls.">
 <img src="./assets/work.svg" width="100%" alt="Things I've built.">
 <a href="https://github.com/aravv27/database-agent"><img src="./assets/row-1-database-agent.svg" width="100%" alt="1. database-agent: Describe an app in plain English. Get a SQLite schema, the SQL for it, and endpoints to go with it."></a>
 <a href="https://github.com/aravv27/PDF-Agent"><img src="./assets/row-2-pdf-agent.svg" width="100%" alt="2. PDF-Agent: A desktop app for reading PDFs and keeping notes per project. Electron and SQLite, everything stays on your machine."></a>
